@@ -1,0 +1,45 @@
+.mc08 .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.mc08 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.mc08 .locator canvas{display:block;width:100%;height:auto}
+.mc08 .lab{flex:1;min-width:0}
+.mc08 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mc08 .row:first-child{margin-bottom:7px}
+.mc08 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.mc08 .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px var(--display)}
+.mc08 .row select{max-width:240px;text-overflow:ellipsis}
+.mc08 .map .slider{min-width:110px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px}
+.mc08 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.mc08 .slider output{color:var(--ink);font-family:var(--mono);min-width:2.5ch}
+.mc08 .toggle,.mc08 .row label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.mc08 .feedback{color:var(--dim);font:13px/1.4 var(--mono);margin-top:6px}
+.mc08 .treenote{color:var(--dim);font-size:13px;line-height:1.5;margin:14px 0 10px}
+.mc08 details.calls{margin:10px 0 4px;border-top:1px solid var(--line)}
+.mc08 details.calls summary{cursor:pointer;font:500 13px var(--ui);padding:9px 0;color:var(--dim)}
+.mc08 ol.log{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto;font:13px/1.55 var(--mono);white-space:pre;scrollbar-width:thin}
+.mc08 ol.log li{cursor:pointer;padding:0 6px;border-left:3px solid transparent}
+.mc08 ol.log li.future{color:var(--dim);opacity:.55}
+.mc08 ol.log li.update{color:#B5381F}
+.mc08 ol.log li.now{border-left-color:var(--focus,#FFB800);background:color-mix(in srgb,#FFB800 16%,transparent)}
+.mc08 .checker{display:grid;gap:6px;margin:8px 0 12px;padding:12px;border:1px solid var(--line);border-radius:4px}
+.mc08 .checker label{font-size:13px;color:var(--dim);margin-top:4px}
+.mc08 .checker textarea{font:13px/1.45 var(--mono);resize:vertical}
+.mc08 .checker input{font:14px var(--mono)}
+.mc08 .checker .error{color:#B5381F;font-size:13px}
+.mc08 .buttons{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.mc08 .map .buttons button,.mc08 .map .checker>button{font-size:13px;padding:6px 10px}
+.mc08 .verdict p{margin:6px 0;font-size:14px;line-height:1.5}
+.mc08 .verdict .ok{border-left:3px solid var(--family);padding-left:8px}
+.mc08 .verdict .bad{border-left:3px solid #E2452B;padding-left:8px}
+.mc08 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.mc08 .map .gestures{font-size:13px}
+.mc08 .map .legend{font-size:13px;gap:10px}
+@media(max-width:1180px){.mc08 .map .locator{width:110px}.mc08 .map .dock{gap:8px;margin:0 8px 8px}.mc08 .row select{max-width:170px}}
+.mc08 .map header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc08 .map .row button.flag::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid var(--dim);border-radius:2px;vertical-align:-1px}
+.mc08 .map .row button.flag[aria-pressed=true]::before{background:var(--family);border-color:var(--family)}
+.mc08 table.answers{border-collapse:collapse;font:13px var(--mono);margin:4px 0}
+.mc08 table.answers th{font:500 13px var(--ui);color:var(--dim);padding:4px 8px;text-align:left}
+.mc08 table.answers td{padding:3px;border:1px solid var(--line)}
+.mc08 .map table.answers input{width:70px;padding:4px 5px;font:13px var(--mono)}
+.mc08 .checker .inline{display:flex;gap:6px;align-items:center}
+.mc08 .map .checker .inline input{width:60px;padding:3px 5px}
+.mc08 ol.log li.keep{border-left-color:var(--family)}

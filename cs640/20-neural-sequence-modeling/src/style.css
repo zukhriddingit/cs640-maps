@@ -1,0 +1,19 @@
+.seq20 .dock{display:flex;gap:16px;align-items:center;background:var(--panel);border-top:1px solid var(--line);padding:12px 18px}
+.seq20 .locator{padding:2px 4px;background:var(--sky);width:17%;min-width:110px}
+.seq20 .locator canvas{width:100%;display:block}
+.seq20 .pad{flex:1;display:grid;gap:8px;min-width:0}
+.seq20 .pad>div,.seq20 .lab{display:flex;align-items:center;gap:7px}
+.seq20 .pad :is(select,button),.seq20 .lab button{font-size:13px;padding:6px 8px}
+.seq20 .knobs select:first-child{flex:1}
+.seq20 .ribbon{overflow:auto;scrollbar-width:thin}
+.seq20 .ribbon span,.seq20 .receipt,.seq20 .live{font:13px/1.45 var(--mono);color:var(--dim)}
+.seq20 .ribbon button{flex:1;font:13px var(--mono);padding:5px;min-width:max-content}
+.seq20 .map .ribbon [aria-pressed=true],.seq20 .map .lab [aria-pressed=true]{color:var(--ink);border-color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+.seq20 .receipt{flex-wrap:wrap;column-gap:16px}
+.seq20 .receipt strong,.seq20 .live{color:var(--ink)}
+.seq20 .lab{flex-wrap:wrap}
+.seq20 .lab:not(:empty),.seq20 .live:not(:empty){margin-top:12px}
+.seq20 .map .legend span{white-space:nowrap}
+.seq20 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)){font-size:13px}
+@media(max-width:1150px){.seq20 .locator{display:none}.seq20 .map .legend{gap:6px}}
+@media(max-height:780px){.seq20 .dock{padding:9px 14px}.seq20 .map .pages{padding-top:12px}.seq20 .map .take{margin:13px 0 7px}}

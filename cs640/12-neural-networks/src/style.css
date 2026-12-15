@@ -1,0 +1,59 @@
+.nn12 .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.nn12 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.nn12 .locator canvas{display:block;width:100%;height:auto}
+.nn12 .lab{flex:1;min-width:0}
+.nn12 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nn12 .row:first-child{margin-bottom:7px}
+.nn12 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.nn12 .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px var(--display)}
+.nn12 .row select{max-width:240px;text-overflow:ellipsis}
+.nn12 .map .slider{min-width:110px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px}
+.nn12 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.nn12 .slider output{color:var(--ink);font-family:var(--mono);min-width:2.5ch}
+.nn12 .toggle,.nn12 .row label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.nn12 .feedback{color:var(--dim);font:13px/1.35 var(--mono);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nn12 .ttt{display:grid;grid-template-columns:repeat(3,26px);gap:2px}
+.nn12 .map .ttt button{width:26px;height:26px;padding:0;font:600 15px var(--display);border-radius:2px;color:var(--ink)}
+.nn12 .map .ttt button:disabled{color:var(--ink);background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.nn12 .map .ttt button.best{outline:2px solid var(--family);outline-offset:-2px}
+.nn12 .treenote{color:var(--dim);font-size:13px;line-height:1.5;margin:14px 0 10px}
+.nn12 details.calls{margin:10px 0 4px;border-top:1px solid var(--line)}
+.nn12 details.calls summary{cursor:pointer;font:500 13px var(--ui);padding:9px 0;color:var(--dim)}
+.nn12 ol.log{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto;font:13px/1.55 var(--mono);white-space:pre;scrollbar-width:thin}
+.nn12 ol.log li{cursor:pointer;padding:0 6px;border-left:3px solid transparent}
+.nn12 ol.log li.future{color:var(--dim);opacity:.55}
+.nn12 ol.log li.update{color:#B5381F}
+.nn12 ol.log li.now{border-left-color:var(--focus,#FFB800);background:color-mix(in srgb,#FFB800 16%,transparent)}
+.nn12 .checker{display:grid;gap:6px;margin:8px 0 12px;padding:12px;border:1px solid var(--line);border-radius:4px}
+.nn12 .checker label{font-size:13px;color:var(--dim);margin-top:4px}
+.nn12 .checker textarea{font:13px/1.45 var(--mono);resize:vertical}
+.nn12 .checker input{font:14px var(--mono)}
+.nn12 .checker .error{color:#B5381F;font-size:13px}
+.nn12 .buttons{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.nn12 .map .buttons button,.nn12 .map .checker>button{font-size:13px;padding:6px 10px}
+.nn12 .verdict p{margin:6px 0;font-size:14px;line-height:1.5}
+.nn12 .verdict .ok{border-left:3px solid var(--family);padding-left:8px}
+.nn12 .verdict .bad{border-left:3px solid #E2452B;padding-left:8px}
+.nn12 .payoffs{overflow-x:auto;margin:6px 0}
+.nn12 .payoffs table{border-collapse:collapse;font:13px var(--mono)}
+.nn12 .payoffs th{font:500 13px var(--ui);color:var(--dim);padding:4px 6px;text-align:left}
+.nn12 .payoffs td{padding:3px;border:1px solid var(--line)}
+.nn12 .map .payoffs input{width:52px;padding:4px 5px;font:13px var(--mono);display:block}
+.nn12 .map .payoffs input.p1{border-left:3px solid #0F7C80}
+.nn12 .map .payoffs input.p2{border-left:3px solid #77726A;margin-top:2px}
+.nn12 .analysis p{font-size:14px;line-height:1.5;margin:7px 0}
+.nn12 .analysis b{font:600 12px var(--ui);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.nn12 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.nn12 .map .gestures{font-size:13px}
+.nn12 .map .legend{font-size:13px;gap:10px}
+@media(max-width:1180px){.nn12 .map .locator{width:110px}.nn12 .map .dock{gap:8px;margin:0 8px 8px}.nn12 .row select{max-width:170px}}
+.nn12 .map header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nn12 .map .row button.flag::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid var(--dim);border-radius:2px;vertical-align:-1px}
+.nn12 .map .row button.flag[aria-pressed=true]::before{background:var(--family);border-color:var(--family)}
+.nn12 .checker .hint,.nn12 .checker .task{font-size:14px;line-height:1.5;margin:2px 0;color:var(--ink)}
+.nn12 .checker .hint{color:var(--dim)}
+.nn12 .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 8px;margin:4px 0}
+.nn12 .field{display:flex;flex-direction:column;gap:3px;font:13px var(--mono);color:var(--dim)}
+.nn12 .map .field input{font:14px var(--mono);padding:4px 6px;width:100%;box-sizing:border-box}
+.nn12 .map .field input.ok{outline:2px solid var(--family);outline-offset:-1px}
+.nn12 .map .field input.bad{outline:2px solid #E2452B;outline-offset:-1px}
+.nn12 .checker select{font-size:13px;padding:4px 6px;justify-self:start}

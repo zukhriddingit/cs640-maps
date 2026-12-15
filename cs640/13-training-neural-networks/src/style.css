@@ -1,0 +1,45 @@
+.tnn13 .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.tnn13 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.tnn13 .locator canvas{display:block;width:100%;height:auto}
+.tnn13 .lab{flex:1;min-width:0}
+.tnn13 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tnn13 .row:first-child{margin-bottom:7px}
+.tnn13 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.tnn13 .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px var(--display)}
+.tnn13 .row select{max-width:240px;text-overflow:ellipsis}
+.tnn13 .map .slider{min-width:110px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px}
+.tnn13 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.tnn13 .slider output{color:var(--ink);font-family:var(--mono);min-width:2.5ch}
+.tnn13 .toggle,.tnn13 .row label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.tnn13 .feedback{color:var(--dim);font:13px/1.35 var(--mono);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tnn13 .checker{display:grid;gap:6px;margin:8px 0 12px;padding:12px;border:1px solid var(--line);border-radius:4px}
+.tnn13 .checker label{font-size:13px;color:var(--dim);margin-top:4px}
+.tnn13 .checker textarea{font:13px/1.45 var(--mono);resize:vertical}
+.tnn13 .checker input{font:14px var(--mono)}
+.tnn13 .checker .error{color:#B5381F;font-size:13px}
+.tnn13 .buttons{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.tnn13 .map .buttons button,.tnn13 .map .checker>button{font-size:13px;padding:6px 10px}
+.tnn13 .verdict p{margin:6px 0;font-size:14px;line-height:1.5}
+.tnn13 .verdict .ok{border-left:3px solid var(--family);padding-left:8px}
+.tnn13 .verdict .bad{border-left:3px solid #E2452B;padding-left:8px}
+.tnn13 .analysis p{font-size:14px;line-height:1.5;margin:7px 0}
+.tnn13 .analysis b{font:600 12px var(--ui);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.tnn13 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.tnn13 .map .gestures{font-size:13px}
+.tnn13 .map .legend{font-size:13px;gap:10px}
+@media(max-width:1180px){.tnn13 .map .locator{width:110px}.tnn13 .map .dock{gap:8px;margin:0 8px 8px}.tnn13 .row select{max-width:170px}}
+.tnn13 .map header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tnn13 .map .row button.flag::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid var(--dim);border-radius:2px;vertical-align:-1px}
+.tnn13 .map .row button.flag[aria-pressed=true]::before{background:var(--family);border-color:var(--family)}
+.tnn13 .box{margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+.tnn13 .boxhead{font:600 12px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.tnn13 pre.code{font:13px/1.55 var(--mono);margin:0 0 8px;white-space:pre-wrap;border-left:3px solid var(--family);padding-left:10px}
+.tnn13 .small{font-size:13px;color:var(--dim);line-height:1.5;margin:6px 0}
+.tnn13 .seq{font:13px/1.55 var(--mono);margin:8px 0 0}
+.tnn13 table.nums{border-collapse:collapse;font:13px var(--mono);width:100%}
+.tnn13 table.nums th{font:500 12px var(--ui);color:var(--dim);text-align:right;padding:3px 6px;border-bottom:1px solid var(--line)}
+.tnn13 table.nums td{text-align:right;padding:3px 6px}
+.tnn13 table.nums td.bad{color:#B5381F;font-weight:600}
+.tnn13 .field,.tnn13 .pair{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim);margin:5px 0}
+.tnn13 .pair{justify-content:space-between}
+.tnn13 .map .field input,.tnn13 .map .pair input{width:78px;font:14px var(--mono);padding:4px 6px}
+.tnn13 .field input{margin-left:auto}

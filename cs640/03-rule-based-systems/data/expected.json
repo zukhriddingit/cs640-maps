@@ -1,0 +1,1116 @@
+{
+ "light": {
+  "fixpoint": [
+   "light_is_on",
+   "power_is_on",
+   "switch_is_up"
+  ],
+  "queries": {
+   "light_is_on": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "switch_is_up",
+    "power_is_on",
+    "light_is_on"
+   ],
+   "models": [
+    7
+   ],
+   "entailed": [
+    "switch_is_up",
+    "power_is_on",
+    "light_is_on"
+   ]
+  }
+ },
+ "pm510": {
+  "fixpoint": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e"
+  ],
+  "queries": {
+   "a": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   },
+   "f": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "g",
+    "f"
+   ],
+   "models": [
+    31,
+    95,
+    127
+   ],
+   "entailed": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  }
+ },
+ "pm512": {
+  "fixpoint": [
+   "a",
+   "d",
+   "f",
+   "g",
+   "p"
+  ],
+  "queries": {
+   "a, d": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "a",
+    "b",
+    "c",
+    "g",
+    "h",
+    "j",
+    "k",
+    "d",
+    "m",
+    "p",
+    "f"
+   ],
+   "models": [
+    1673,
+    1675,
+    1677,
+    1679,
+    1689,
+    1691,
+    1693,
+    1695,
+    1707,
+    1711,
+    1723,
+    1727,
+    1739,
+    1743,
+    1755,
+    1759,
+    1771,
+    1775,
+    1787,
+    1791,
+    2011,
+    2015,
+    2043,
+    2047
+   ],
+   "entailed": [
+    "a",
+    "g",
+    "d",
+    "p",
+    "f"
+   ]
+  }
+ },
+ "pm513": {
+  "fixpoint": [
+   "c",
+   "g"
+  ],
+  "queries": {
+   "g": {
+    "first": [],
+    "firstCut": true,
+    "all": [],
+    "allCut": true
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "g",
+    "a",
+    "b",
+    "c"
+   ],
+   "models": [
+    9,
+    15
+   ],
+   "entailed": [
+    "g",
+    "c"
+   ]
+  }
+ },
+ "house": {
+  "fixpoint": [
+   "down_s1",
+   "light_l1",
+   "light_l2",
+   "lit_l2",
+   "live_l2",
+   "live_outside",
+   "live_p1",
+   "live_p2",
+   "live_w2",
+   "live_w3",
+   "live_w4",
+   "live_w5",
+   "live_w6",
+   "ok_cb1",
+   "ok_cb2",
+   "ok_l1",
+   "ok_l2",
+   "up_s2",
+   "up_s3"
+  ],
+  "queries": {
+   "lit_l2": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   },
+   "lit_l1": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "light_l6": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  }
+ },
+ "housebug": {
+  "fixpoint": [
+   "down_s1",
+   "light_l1",
+   "light_l2",
+   "lit_l1",
+   "lit_l2",
+   "live_l1",
+   "live_l2",
+   "live_outside",
+   "live_p1",
+   "live_p2",
+   "live_w0",
+   "live_w1",
+   "live_w2",
+   "live_w3",
+   "live_w4",
+   "live_w5",
+   "live_w6",
+   "ok_cb1",
+   "ok_cb2",
+   "ok_l1",
+   "ok_l2",
+   "up_s2",
+   "up_s3"
+  ],
+  "queries": {
+   "lit_l1": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "diagnosis": {
+  "fixpoint": [
+   "dark_l1",
+   "dark_l2",
+   "light_l1",
+   "light_l2",
+   "live_outside",
+   "live_w5",
+   "up_s1",
+   "up_s2",
+   "up_s3"
+  ],
+  "queries": {
+   "false": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  },
+  "conflicts": [
+   [
+    "ok_cb1",
+    "ok_l1",
+    "ok_s1",
+    "ok_s2"
+   ],
+   [
+    "ok_cb1",
+    "ok_l2",
+    "ok_s3"
+   ]
+  ],
+  "diagnoses": [
+   [
+    "ok_cb1"
+   ],
+   [
+    "ok_l1",
+    "ok_l2"
+   ],
+   [
+    "ok_l1",
+    "ok_s3"
+   ],
+   [
+    "ok_l2",
+    "ok_s1"
+   ],
+   [
+    "ok_l2",
+    "ok_s2"
+   ],
+   [
+    "ok_s1",
+    "ok_s3"
+   ],
+   [
+    "ok_s2",
+    "ok_s3"
+   ]
+  ],
+  "explanations": {
+   "false": []
+  }
+ },
+ "alarm": {
+  "fixpoint": [],
+  "queries": {
+   "alarm": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "alarm, smoke": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "alarm",
+    "tampering",
+    "fire",
+    "smoke"
+   ],
+   "models": [
+    0,
+    1,
+    3,
+    8,
+    9,
+    11,
+    13,
+    15
+   ],
+   "entailed": []
+  },
+  "conflicts": [],
+  "diagnoses": [],
+  "explanations": {
+   "alarm": [
+    [
+     "fire"
+    ],
+    [
+     "tampering"
+    ]
+   ],
+   "alarm, smoke": [
+    [
+     "fire"
+    ]
+   ]
+  }
+ },
+ "wheeze": {
+  "fixpoint": [],
+  "queries": {
+   "wheezing": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "wheezing, fever": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "wheezing, nonsmoker": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "bronchitis",
+    "influenza",
+    "smokes",
+    "coughing",
+    "wheezing",
+    "fever",
+    "infection",
+    "sore_throat",
+    "nonsmoker"
+   ],
+   "models": [
+    0,
+    8,
+    16,
+    24,
+    25,
+    29,
+    32,
+    40,
+    48,
+    56,
+    57,
+    61,
+    96,
+    104,
+    112,
+    120,
+    121,
+    125,
+    128,
+    136,
+    144,
+    152,
+    153,
+    157,
+    160,
+    168,
+    176,
+    184,
+    185,
+    187,
+    189,
+    191,
+    224,
+    232,
+    240,
+    248,
+    249,
+    251,
+    253,
+    255,
+    256,
+    264,
+    272,
+    280,
+    281,
+    288,
+    296,
+    304,
+    312,
+    313,
+    352,
+    360,
+    368,
+    376,
+    377,
+    384,
+    392,
+    400,
+    408,
+    409,
+    416,
+    424,
+    432,
+    440,
+    441,
+    443,
+    480,
+    488,
+    496,
+    504,
+    505,
+    507
+   ],
+   "entailed": []
+  },
+  "conflicts": [
+   [
+    "nonsmoker",
+    "smokes"
+   ]
+  ],
+  "diagnoses": [
+   [
+    "nonsmoker"
+   ],
+   [
+    "smokes"
+   ]
+  ],
+  "explanations": {
+   "wheezing": [
+    [
+     "influenza"
+    ],
+    [
+     "smokes"
+    ]
+   ],
+   "wheezing, fever": [
+    [
+     "infection",
+     "smokes"
+    ],
+    [
+     "influenza"
+    ]
+   ],
+   "wheezing, nonsmoker": [
+    [
+     "influenza",
+     "nonsmoker"
+    ]
+   ]
+  }
+ },
+ "pm529": {
+  "fixpoint": [
+   "p",
+   "q",
+   "t"
+  ],
+  "queries": {
+   "p": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   }
+  },
+  "worlds": {
+   "atoms": [
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "w"
+   ],
+   "models": [
+    19,
+    22,
+    23,
+    25,
+    27,
+    29,
+    31,
+    57,
+    59,
+    61,
+    63
+   ],
+   "entailed": [
+    "t"
+   ]
+  }
+ },
+ "family": {
+  "fixpoint": [
+   "father(john,mary)",
+   "female(jane)",
+   "gives(john,book,mary)",
+   "likes(john,mary)",
+   "likes(mary,john)",
+   "owns(john,gold)",
+   "parent(john,mary)",
+   "valuable(gold)"
+  ],
+  "queries": {
+   "likes(john,mary)": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   },
+   "parent(john,patrick)": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "likes(john,X)": {
+    "first": [
+     [
+      "mary"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "mary"
+     ]
+    ],
+    "allCut": false
+   },
+   "parent(X,mary)": {
+    "first": [
+     [
+      "john"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "john"
+     ]
+    ],
+    "allCut": false
+   },
+   "gives(john,X,mary), valuable(X)": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  }
+ },
+ "ancestor": {
+  "fixpoint": [
+   "ancestor(jack,jack)",
+   "ancestor(jack,jim)",
+   "ancestor(jack,john)",
+   "ancestor(jack,mary)",
+   "ancestor(jim,jack)",
+   "ancestor(jim,jim)",
+   "ancestor(jim,john)",
+   "ancestor(jim,mary)",
+   "ancestor(john,jack)",
+   "ancestor(john,jim)",
+   "ancestor(john,john)",
+   "ancestor(john,mary)",
+   "ancestor(mary,jack)",
+   "ancestor(mary,jim)",
+   "ancestor(mary,john)",
+   "ancestor(mary,mary)",
+   "father(jack,mary)",
+   "father(jim,john)",
+   "father(john,jack)",
+   "mother(mary,jim)",
+   "parent(jack,mary)",
+   "parent(jim,john)",
+   "parent(john,jack)",
+   "parent(mary,jim)"
+  ],
+  "queries": {
+   "ancestor(mary,john)": {
+    "first": [],
+    "firstCut": true,
+    "all": [],
+    "allCut": true
+   }
+  }
+ },
+ "ancestor2": {
+  "fixpoint": [
+   "ancestor(jack,jack)",
+   "ancestor(jack,jim)",
+   "ancestor(jack,john)",
+   "ancestor(jack,mary)",
+   "ancestor(jim,jack)",
+   "ancestor(jim,jim)",
+   "ancestor(jim,john)",
+   "ancestor(jim,mary)",
+   "ancestor(john,jack)",
+   "ancestor(john,jim)",
+   "ancestor(john,john)",
+   "ancestor(john,mary)",
+   "ancestor(mary,jack)",
+   "ancestor(mary,jim)",
+   "ancestor(mary,john)",
+   "ancestor(mary,mary)",
+   "father(jack,mary)",
+   "father(jim,john)",
+   "father(john,jack)",
+   "mother(mary,jim)",
+   "parent(jack,mary)",
+   "parent(jim,john)",
+   "parent(john,jack)",
+   "parent(mary,jim)"
+  ],
+  "queries": {
+   "ancestor(mary,john)": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     [],
+     [],
+     []
+    ],
+    "allCut": true
+   },
+   "ancestor(mary,bob)": {
+    "first": [],
+    "firstCut": true,
+    "all": [],
+    "allCut": true
+   }
+  }
+ },
+ "ancestor3": {
+  "fixpoint": [
+   "ancestor(jack,jack)",
+   "ancestor(jack,jim)",
+   "ancestor(jack,john)",
+   "ancestor(jack,mary)",
+   "ancestor(jim,jack)",
+   "ancestor(jim,jim)",
+   "ancestor(jim,john)",
+   "ancestor(jim,mary)",
+   "ancestor(john,jack)",
+   "ancestor(john,jim)",
+   "ancestor(john,john)",
+   "ancestor(john,mary)",
+   "ancestor(mary,jack)",
+   "ancestor(mary,jim)",
+   "ancestor(mary,john)",
+   "ancestor(mary,mary)",
+   "father(jack,mary)",
+   "father(jim,john)",
+   "father(john,jack)",
+   "mother(mary,jim)",
+   "parent(jack,mary)",
+   "parent(jim,john)",
+   "parent(john,jack)",
+   "parent(mary,jim)"
+  ],
+  "queries": {
+   "ancestor(mary,john)": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "allCut": true
+   },
+   "ancestor(mary,bob)": {
+    "first": [],
+    "firstCut": true,
+    "all": [],
+    "allCut": true
+   }
+  }
+ },
+ "shakira": {
+  "fixpoint": [
+   "born_in(shakira,atlantico)",
+   "born_in(shakira,barranquilla)",
+   "born_in(shakira,colombia)",
+   "born_in(shakira,south_america)",
+   "part_of(atlantico,colombia)",
+   "part_of(barranquilla,atlantico)",
+   "part_of(colombia,south_america)"
+  ],
+  "queries": {
+   "born_in(P,colombia)": {
+    "first": [
+     [
+      "shakira"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "shakira"
+     ]
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "geo": {
+  "fixpoint": [
+   "borders(argentina,brazil)",
+   "borders(argentina,chile)",
+   "borders(argentina,paraguay)",
+   "borders(brazil,argentina)",
+   "borders(brazil,paraguay)",
+   "borders(brazil,peru)",
+   "borders(chile,argentina)",
+   "borders(chile,peru)",
+   "borders(paraguay,argentina)",
+   "borders(paraguay,brazil)",
+   "borders(peru,brazil)",
+   "borders(peru,chile)",
+   "borders0(argentina,brazil)",
+   "borders0(argentina,chile)",
+   "borders0(argentina,paraguay)",
+   "borders0(brazil,paraguay)",
+   "borders0(brazil,peru)",
+   "borders0(chile,peru)",
+   "language(argentina,spanish)",
+   "language(brazil,portuguese)",
+   "language(chile,spanish)",
+   "language(paraguay,spanish)",
+   "language(peru,spanish)"
+  ],
+  "queries": {
+   "language(C,spanish)": {
+    "first": [
+     [
+      "argentina"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "argentina"
+     ],
+     [
+      "chile"
+     ],
+     [
+      "paraguay"
+     ],
+     [
+      "peru"
+     ]
+    ],
+    "allCut": false
+   },
+   "borders0(paraguay,X)": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "borders(paraguay,X)": {
+    "first": [
+     [
+      "brazil"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "argentina"
+     ],
+     [
+      "brazil"
+     ]
+    ],
+    "allCut": false
+   },
+   "borders(X,Y)": {
+    "first": [
+     [
+      "chile",
+      "peru"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "argentina",
+      "brazil"
+     ],
+     [
+      "argentina",
+      "chile"
+     ],
+     [
+      "argentina",
+      "paraguay"
+     ],
+     [
+      "brazil",
+      "argentina"
+     ],
+     [
+      "brazil",
+      "paraguay"
+     ],
+     [
+      "brazil",
+      "peru"
+     ],
+     [
+      "chile",
+      "argentina"
+     ],
+     [
+      "chile",
+      "peru"
+     ],
+     [
+      "paraguay",
+      "argentina"
+     ],
+     [
+      "paraguay",
+      "brazil"
+     ],
+     [
+      "peru",
+      "brazil"
+     ],
+     [
+      "peru",
+      "chile"
+     ]
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "penguin": {
+  "fixpoint": [
+   "bird(pingu)",
+   "bird(tweety)",
+   "can_fly(tweety)",
+   "cannot_fly(pingu)",
+   "penguin(pingu)"
+  ],
+  "queries": {
+   "can_fly(tweety)": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   },
+   "can_fly(pingu)": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   },
+   "can_fly(X)": {
+    "first": [
+     [
+      "tweety"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "tweety"
+     ]
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "foo": {
+  "fixpoint": null,
+  "queries": {
+   "foo(a)": {
+    "first": [],
+    "firstCut": true,
+    "all": [],
+    "allCut": true
+   }
+  }
+ },
+ "flounder": {
+  "fixpoint": [
+   "p(d)",
+   "q(a)",
+   "q(b)",
+   "r(d)"
+  ],
+  "queries": {
+   "p(X)": {
+    "first": [
+     [
+      "d"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "d"
+     ]
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "occurs": {
+  "fixpoint": "unsafe",
+  "queries": {
+   "lt(Y,Y)": {
+    "first": [],
+    "firstCut": false,
+    "all": [],
+    "allCut": false
+   }
+  }
+ },
+ "append": {
+  "fixpoint": "unsafe",
+  "queries": {
+   "append(F,c(L,nil),c(l,c(i,c(s,c(t,nil)))))": {
+    "first": [
+     [
+      "c(l,c(i,c(s,nil)))",
+      "t"
+     ]
+    ],
+    "firstCut": false,
+    "all": [
+     [
+      "c(l,c(i,c(s,nil)))",
+      "t"
+     ]
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "fair": {
+  "fixpoint": "infinite",
+  "queries": {
+   "a": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   },
+   "num(s(s(0)))": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   }
+  }
+ },
+ "smile": {
+  "fixpoint": [
+   "action(e,walking)",
+   "child(p,d)",
+   "daughter(p,d)",
+   "false",
+   "first_walk(e,d)",
+   "happy(p,e)",
+   "knows_performer(p,e,d)",
+   "loves(p,d)",
+   "performer(e,d)",
+   "person(p)",
+   "sees(p,e)",
+   "significant(e,d)",
+   "smiling(p,e)"
+  ],
+  "queries": {
+   "smiling(p,e)": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   },
+   "false": {
+    "first": [
+     []
+    ],
+    "firstCut": false,
+    "all": [
+     []
+    ],
+    "allCut": false
+   }
+  }
+ }
+}

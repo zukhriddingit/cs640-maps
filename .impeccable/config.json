@@ -1,0 +1,62 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "cs640/19-classical-machine-translation/review/site/index.html"
+        ],
+        "createdAt": "2026-12-14T07:12:44.782Z",
+        "reason": "user confirmed: asked about the warm paper ground on 2026-12-14, owner replied 'Warm paper is ok i guess'"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "cs640/*/review/**"
+        ],
+        "createdAt": "2026-12-14T07:15:30.672Z",
+        "reason": "user confirmed 2026-12-14: 'Allow the cream background rule' (voice); warm paper ground is the approved design"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "offline/**"
+        ],
+        "createdAt": "2026-12-14T07:15:30.689Z",
+        "reason": "user confirmed 2026-12-14: 'Allow the cream background rule' (voice); warm paper ground is the approved design"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "dist/**"
+        ],
+        "createdAt": "2026-12-14T07:15:30.703Z",
+        "reason": "user confirmed 2026-12-14: 'Allow the cream background rule' (voice); warm paper ground is the approved design"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-14T07:15:30.718Z",
+        "reason": "user confirmed 2026-12-14: 'Allow the cream background rule' (voice); warm paper ground is the approved design"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "cs640/*/index.html"
+        ],
+        "createdAt": "2026-12-14T07:15:30.733Z",
+        "reason": "user confirmed 2026-12-14: 'Allow the cream background rule' (voice); warm paper ground is the approved design"
+      }
+    ]
+  }
+}

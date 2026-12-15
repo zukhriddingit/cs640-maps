@@ -1,0 +1,34 @@
+.rb03 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.rb03 .map .take b{font-size:13px}
+.rb03 .map .hot.lit{background:var(--focus);color:#1c1b19}
+.rb03 .map button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.rb03 .map .dock{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:7px 14px;background:var(--panel)}
+.rb03 .labbox{display:grid;gap:6px;flex:1;min-width:0}
+.rb03 .labtools{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.rb03 .labtools .slider{flex:1;min-width:110px;max-width:220px;font-size:13px}
+.rb03 .labtools input[type=range]{accent-color:var(--family);margin:0}
+.rb03 .map .dock :is(button,select){padding:6px 10px;border-radius:4px;font-size:13px}
+.rb03 .map .dock button.locator{padding:0;border:1px solid var(--line);overflow:hidden;background:var(--sky);align-self:stretch}
+.rb03 .locator canvas{display:block;width:150px;height:105px}
+.rb03 .labstatus{font:13px/1.4 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rb03 .labstatus.bad,.rb03 .ederr.bad,.rb03 .trace .bad{color:#C2361F}
+.rb03 .lablabel{font:600 13px/1 var(--ui);color:var(--dim);margin-left:4px}
+.rb03 .map input.query{font:13px var(--mono);padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--sky);color:var(--ink);min-width:150px;flex:1;max-width:300px}
+.rb03 .stage .editor{position:absolute;right:14px;top:14px;width:min(400px,46%);max-height:calc(100% - 28px);overflow:auto;z-index:4;background:var(--panel);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 22px #0002;padding:12px;display:grid;gap:8px}
+.rb03 .edhead{display:flex;align-items:center;justify-content:space-between;font:600 14px var(--ui)}
+.rb03 .map .edclose{border:none;font-size:20px;padding:0 6px;line-height:1}
+.rb03 .editor select{font-size:13px;padding:6px}
+.rb03 .editor textarea{font:13px/1.45 var(--mono);min-height:260px;resize:vertical;padding:8px;border:1px solid var(--line);border-radius:4px;background:var(--sky);color:var(--ink);tab-size:2}
+.rb03 .ederr{font:13px/1.4 var(--mono);color:var(--dim);white-space:pre-wrap}
+.rb03 .edhint{font:13px/1.4 var(--ui);color:var(--dim)}
+.rb03 .edrow{display:flex;gap:6px;flex-wrap:wrap}
+.rb03 .map .edrow button{font-size:13px;padding:6px 10px}
+.rb03 .steptools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 4px}
+.rb03 .map .steptools button,.rb03 .map .steptools select{font-size:13px;padding:6px 9px;border-radius:4px}
+.rb03 .steptools .slider{min-width:220px;font-size:13px}
+.rb03 .unify{display:grid;gap:6px;width:100%}
+.rb03 .unify input.query{max-width:none}
+.rb03 .trace{margin:4px 0 0;padding-left:20px;font:13px/1.45 var(--ui);display:grid;gap:5px}
+.rb03 .trace code{display:block;font:13px/1.4 var(--mono);color:var(--dim)}
+.rb03 .trace .good{font-weight:600}
+@media(max-width:1300px){.rb03 .locator canvas{width:120px;height:84px}.rb03 .map input.query{min-width:110px}}
+@media(max-width:1100px){.rb03 .locator canvas{width:92px;height:64px}.rb03 .labtools{gap:4px}.rb03 .map .dock{padding:6px;gap:6px}}

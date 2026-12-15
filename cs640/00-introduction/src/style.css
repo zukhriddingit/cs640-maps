@@ -1,0 +1,15 @@
+.intro00 .map .dock{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:8px 14px;background:var(--panel)}
+.intro00 .labbox{display:grid;gap:7px;flex:1;min-width:0}
+.intro00 .labtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.intro00 .labtools .slider{flex:1;min-width:120px;max-width:300px;display:flex;gap:7px;align-items:center;font-size:13px}
+.intro00 .labtools input{accent-color:var(--family);margin:0;flex:1}
+.intro00 .labtools output{font:13px var(--mono);color:var(--ink);min-width:3ch}
+.intro00 .map .dock :is(button,select){padding:6px 10px;border-radius:4px;font-size:13px}
+.intro00 .map .dock select{max-width:360px;text-overflow:ellipsis}
+.intro00 .map .dock button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.intro00 .labstatus{font:13px/1.4 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.intro00 .map .labreset{color:var(--dim)}
+.intro00 .map .hot.lit{background:var(--focus);color:#1c1b19}
+.intro00 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.intro00 .map .take b,.intro00 .map .gestures{font-size:13px}
+.intro00 .map .legend{font-size:13px}
+@media(max-width:1200px){.intro00 .map .dock{padding:6px 8px;gap:6px}.intro00 .labtools{gap:5px}}

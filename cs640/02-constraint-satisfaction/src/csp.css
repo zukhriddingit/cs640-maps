@@ -1,0 +1,37 @@
+.csp .map .dock{display:flex;align-items:flex-start;gap:14px;border-top:1px solid var(--line);padding:8px 14px;background:var(--panel);max-height:42%;overflow:auto;scrollbar-width:thin}
+.csp .map .dock button.locator{padding:0;border:1px solid var(--line);overflow:hidden;background:var(--sky);flex:none}
+.csp .locator canvas{display:block;width:160px;height:63px}
+.csp .lab{flex:1;min-width:0;display:grid;gap:6px}
+.csp .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.csp .map .dock :is(button,select){font-size:13px;padding:6px 9px;border-radius:4px}
+.csp .map .pick{min-width:180px}
+.csp .caption{flex:1;min-width:160px;font:13px/1.35 var(--ui,inherit);color:var(--dim)}
+.csp .map .slider{min-width:150px;flex:1;max-width:330px;display:flex;gap:7px;align-items:center;font-size:13px}
+.csp .slider input{min-width:60px;flex:1;accent-color:var(--family);margin:0}
+.csp .slider output{color:var(--ink);font:13px var(--mono);white-space:nowrap}
+.csp .feedback{color:var(--dim);font:13px/1.4 var(--mono);display:grid;gap:2px}
+.csp .editor summary{cursor:pointer;font-size:13px;color:var(--ink);padding:3px 0}
+.csp .editor[open]{border-top:1px solid var(--line);padding-top:6px}
+.csp .domains{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 14px;margin:6px 0}
+.csp .domains .var{display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+.csp .domains .name{font:600 13px var(--mono);min-width:74px}
+.csp .map .chip{font:13px var(--mono);padding:3px 7px;border-radius:3px}
+.csp .map .chip[aria-pressed=false]{color:var(--dim);text-decoration:line-through;text-decoration-color:#E2452B;background:transparent}
+.csp .map .chip[aria-pressed=true]{background:var(--sky)}
+.csp .map .chip.added{border-color:var(--family)}
+.csp .cons{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.csp .add{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0;font-size:13px}
+.csp .add input{width:64px;padding:5px 7px}
+.csp .map .reset{color:var(--dim)}
+.csp .hand{border-left:3px solid var(--family);padding:2px 0 2px 16px;margin:6px 0 18px;display:grid;gap:9px;font-size:15px;line-height:1.45}
+.csp .hand p{margin:0}
+.csp .map .hand .chip[aria-pressed=true]{background:#E2452B;color:#fff;text-decoration:line-through}
+.csp .map .hand .chip[aria-pressed=false]{text-decoration:none;color:var(--ink);background:var(--panel)}
+.csp .hand .verdict{font-size:14px}
+.csp .hand .ok{color:var(--ink)}
+.csp .hand .no{color:#E2452B}
+.csp .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.csp .map .gestures,.csp .map .take b{font-size:13px}
+.csp .map .legend{font-size:13px}
+.csp .legend .scale span,.csp .scale .bound{font-size:13px}
+.csp .map .hot.lit{background:var(--focus);color:#1c1b19}
+@media(max-width:1200px){.csp .locator canvas{width:120px;height:47px}.csp .map .dock{gap:8px;padding:6px 8px}}

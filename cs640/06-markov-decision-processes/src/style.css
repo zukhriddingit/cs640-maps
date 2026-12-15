@@ -1,0 +1,31 @@
+.mdp06 .map .dock{display:flex;align-items:center;gap:14px;margin:0 15px 12px;padding:9px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.mdp06 .lab{flex:1;min-width:0;display:grid;gap:7px}
+.mdp06 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mdp06 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.mdp06 .summary{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:13px/1.3 ui-monospace,"SF Mono",Menlo,monospace;color:var(--ink)}
+.mdp06 .map .slider{display:flex;align-items:center;gap:7px;font-size:13px;min-width:150px}
+.mdp06 .slider input{min-width:70px;flex:1;accent-color:var(--family)}
+.mdp06 .slider output{font:13px ui-monospace,Menlo,monospace;color:var(--ink);min-width:2.6em}
+.mdp06 .extra .kit{margin:14px 0 4px;padding:11px 12px;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+.mdp06 .kit-title{display:block;font:600 11px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.mdp06 .kit-note{font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--dim);margin:0 0 8px}
+.mdp06 .kit-out{font:13px/1.45 ui-monospace,"SF Mono",Menlo,monospace;color:var(--ink);margin:8px 0 0;white-space:pre-wrap}
+.mdp06 .kit-out pre{margin:6px 0 0;font:inherit;white-space:pre-wrap}
+.mdp06 pre.kit-out{white-space:pre}
+.mdp06 .kit-out.bad,.mdp06 .kit-out .bad{color:#C2361F}
+.mdp06 [data-mode=night] .kit-out.bad,.mdp06 [data-mode=night] .kit-out .bad{color:#F0805F}
+.mdp06 .kit-out .good{color:var(--family);font-weight:600}
+.mdp06 .kit-row{display:flex;flex-wrap:wrap;gap:7px;align-items:flex-end;margin-top:8px}
+.mdp06 .map .kit button{font-size:13px;padding:5px 9px}
+.mdp06 .map .kit button.primary-s{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.mdp06 .kit select{font-size:13px;margin-bottom:6px;max-width:100%}
+.mdp06 .field{display:inline-flex;flex-direction:column;gap:3px;font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--dim)}
+.mdp06 .field input{width:74px}
+.mdp06 .field.wide input{width:190px}
+.mdp06 .kit input[type=number],.mdp06 .kit input:not([type]){font:13px ui-monospace,Menlo,monospace;padding:4px 5px;border:1px solid var(--line);border-radius:3px;background:var(--sky);color:var(--ink)}
+.mdp06 .grid-in{border-collapse:collapse;margin-top:4px}
+.mdp06 .grid-in th{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--dim);padding:2px 5px;text-align:left;font-weight:500}
+.mdp06 .grid-in td{padding:2px 3px}
+.mdp06 .grid-in input{width:58px}
+.mdp06 .kit .slider{margin:5px 0}
+@media(max-width:1180px){.mdp06 .map .dock{gap:8px;margin:0 8px 8px}.mdp06 .map .slider{min-width:110px}}

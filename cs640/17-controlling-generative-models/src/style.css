@@ -1,0 +1,23 @@
+.cgm17 .map .dock{display:flex;align-items:center;gap:14px;margin:0 15px 12px;padding:9px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.cgm17 .lab{flex:1;min-width:0;display:grid;gap:7px}
+.cgm17 .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cgm17 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.cgm17 .keys{display:flex;gap:5px}
+.cgm17 .keys button{font:13px ui-monospace,"SF Mono",Menlo,monospace;border-left:4px solid var(--hue)}
+.cgm17 .keys button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.cgm17 .summary{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:13px/1.3 ui-monospace,"SF Mono",Menlo,monospace;color:var(--ink)}
+.cgm17 .map .row .slider{display:flex;align-items:center;gap:7px;font-size:13px;min-width:190px;flex:1}
+.cgm17 .row .slider input{min-width:70px;flex:1;accent-color:var(--family)}
+.cgm17 .slider output{font:13px ui-monospace,Menlo,monospace;color:var(--ink);min-width:3em;order:2}
+.cgm17 .extra .kit{margin:14px 0 4px;padding:11px 12px;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+.cgm17 .kit-title{display:block;font:600 11px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.cgm17 .kit-note{font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--dim);margin:0 0 8px}
+.cgm17 .kit-out{font:13px/1.45 ui-monospace,"SF Mono",Menlo,monospace;color:var(--ink);margin:8px 0 0;white-space:pre-wrap}
+.cgm17 pre.kit-out{white-space:pre;overflow:auto}
+.cgm17 .kit-row{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:8px}
+.cgm17 .map .kit button{font-size:13px;padding:5px 9px}
+.cgm17 .map .kit button.primary-s{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.cgm17 .kit select{font-size:13px;margin:6px 0;max-width:100%}
+.cgm17 .kit .slider{margin:6px 0}
+.cgm17 .kit .slider input{accent-color:var(--family)}
+@media(max-width:1180px){.cgm17 .map .dock{gap:8px;margin:0 8px 8px}.cgm17 .map .row .slider{min-width:140px}}

@@ -1,0 +1,19 @@
+.search01 .map .dock{display:flex;align-items:center;gap:14px;margin:0 15px 12px;padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.search01 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.search01 .locator canvas{display:block;width:100%;height:auto}
+.search01 .lab{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.search01 .row,.search01 .quick{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.search01 .row:empty{display:none}
+.search01 .map .row :is(select,button),.search01 .map .quick button{font-size:13px;padding:4px 8px}
+.search01 .row select{max-width:160px;text-overflow:ellipsis}
+.search01 .map .slider{min-width:150px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px;color:var(--dim)}
+.search01 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.search01 .slider output{color:var(--ink);font-family:ui-monospace,"SF Mono",Menlo,monospace;min-width:5ch}
+.search01 .row .value{font:600 13px ui-monospace,"SF Mono",Menlo,monospace;min-width:2.5ch;text-align:center}
+.search01 .row button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.search01 .feedback{color:var(--dim);font-size:13px;line-height:1.3;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.search01 .map .quick{margin-top:10px}
+.search01 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.search01 .map .gestures{font-size:13px}
+.search01 .map .legend{font-size:13px}
+.search01 .map header strong{white-space:nowrap}
+@media(max-width:1380px){.search01 .map .locator{width:96px}.search01 .map .dock{gap:8px;margin:0 8px 8px;padding:6px 8px}.search01 .row select{max-width:118px}.search01 .map .row :is(select,button){padding:3px 6px}.search01 .map .slider{min-width:120px}.search01 .lab{gap:4px}}

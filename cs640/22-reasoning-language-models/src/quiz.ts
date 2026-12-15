@@ -1,0 +1,47 @@
+import type {Question} from '../../../engine/types.ts'
+import {steps} from './study.ts'
+export const questions:Question[]=[]
+function q(n:number,prompt:string,answer:string,truth?:boolean){
+  const step=steps[n-1],k=questions.length
+  const his=k<6
+  questions.push({step:step.title,prompt,answer,truth,source:his?'Instructor · Practice 5 '+(k===5?'Problem 1':'T/F '+(k+1)):'Original · '+step.source,attribution:his?'Worked answer, not the official key':undefined})
+}
+q(6,'InstructGPT was trained purely by supervised fine-tuning on human demonstrations, without any reinforcement learning.','Demonstrations trained a supervised policy. Human comparisons trained a reward model, then PPO optimized the policy against it.',false)
+q(13,'Chain-of-thought prompting requires finetuning a separate model checkpoint on rationale-annotated data for each new reasoning task.','Wei supplied solved examples in the prompt. The same checkpoint could perform many tasks without gradient updates.',false)
+q(20,'Chain of thought in LLM output is conclusive evidence that the network is genuinely reasoning.','A generated explanation can be unfaithful or mistaken. The pie example even gets the right answer while reversing what the numbers mean.',false)
+q(35,'Reasoning language models tend to outperform standard language models for low-complexity tasks while standard language models tend to perform better for higher complexity.','The tendency is reversed. Standard models often suffice on simple tasks, while harder multistep problems offer more room for reasoning gains. Neither is guaranteed to solve the hardest cases.',false)
+q(28,'The training of reasoning models leverages the property that correct final answers guarantee the underlying reasoning is correct, allowing final-answer rewards to guarantee high quality correct proofs for further training.','A guess or invalid argument may end correctly. Rewarding only that outcome can reinforce errors and admit bad proofs into later training.',false)
+q(2,'Why are language models not aligned with their users’ interests before post-training?','Pretraining rewards predicting the next token in mixed internet text written for many purposes. A likely continuation can ignore the request, repeat falsehoods or cause harm because there is no direct objective for helping the user safely.')
+q(3,'During answer-only fine-tuning the prompt is excluded from the model’s input.','The prompt conditions the answer. Only its own loss terms are masked.',false)
+q(5,'What two kinds of feedback did OpenAI collect, and which model learned from each?','Demonstrations trained the policy by imitation. Comparisons taught a reward model which outputs people preferred.')
+q(5,'Adding the same constant to both reward scores preserves the predicted preference.','The sigmoid uses their difference. The added constants cancel.',true)
+q(6,'A human had to rank every reply sampled during PPO.','The learned reward model graded repeated policy samples. Humans supplied upstream data.',false)
+q(7,'On customer prompts, labelers preferred the much smaller InstructGPT to the largest GPT-3 in the comparison.','The 1.3B model beat the 175B base in this preference test. That says nothing universal about size.',true)
+q(7,'How did OpenAI check safety, and what remained unresolved?','TruthfulQA and RealToxicityPrompts showed fewer imitated falsehoods and modestly lower toxicity. Human reviews saw fewer fabrications, but bias and harmful outputs persisted and several rare harms showed no significant improvement.')
+q(4,'Why might FLAN and T0 lose on customer prompts despite instruction training?','Their academic tasks differed from deployed requests. Training on representative prompts can matter as much as teaching the general instruction format.')
+q(8,'What was the alignment tax and how did OpenAI reduce it?','Customer-focused optimization reduced some academic scores. Mixing original pretraining data and its likelihood objective into RL reduced that loss while retaining much of the preference and safety gain.')
+q(9,'What evidence argues against simply overfitting to individual labelers?','Held-out labelers preferred InstructGPT at similar rates. Reward models also predicted preferences across subsets, though both tests sampled limited populations.')
+q(10,'More reliable obedience can make an assistant less safe.','A harmful request might also be followed more reliably. Refusal and deployment safeguards still matter.',true)
+q(11,'An assistant can retain its accuracy and become less calibrated.','Its confidence can rise while outcomes stay fixed. The gap between confidence and hit rate then changes.',true)
+q(12,'What does Wei add to standard few-shot prompting and why can it help?','Each exemplar inserts natural-language steps before the answer. These intermediate results become context for later steps, allowing decomposition and extra computation.')
+q(14,'Wei’s main arithmetic result depended on voting over multiple samples.','The main experiments used greedy decoding. Voting was a separate improvement cited by the paper.',false)
+q(15,'Why would a one-step problem show a smaller gain from CoT?','There may be little to decompose. A high direct baseline also leaves little room for improvement.')
+q(16,'Strings of dots matched full CoT gains, establishing that extra tokens explain the result.','Dots and delayed reasoning were close to baseline. Equation-only prompting helped some easier mappings but failed to match full CoT on GSM8K.',false)
+q(17,'Changing annotators often preserved gains, so the order of demonstrations never mattered.','The coin task showed considerable order sensitivity. Robustness is a tendency.',false)
+q(18,'Why could a coherent SayCan plan still fail?','The plan must use the available objects and actions. The proposed Sprite was absent from the inventory.')
+q(19,'How did Wei test generalization to longer symbolic tasks?','The demonstrations had two names or two possible flips. Three- and four-step tests showed partial transfer with CoT on sufficiently large models.')
+q(21,'A calculator can fix a valid expression evaluated incorrectly without repairing a misunderstanding of the question.','Recomputing the thorns fixes arithmetic. Choosing the right quantity for coaching hours requires interpreting the problem.',true)
+q(22,'Zero-shot CoT and few-shot CoT both require at least one worked demonstration.','A step-by-step instruction alone is zero-shot. Wei illustrated worked demonstrations.',false)
+q(23,'A user who sees only the final answer can infer that no intermediate tokens were generated.','A system may hide the intermediate channel. Visibility and generation are separate.',false)
+q(24,'How does self-consistency choose an answer, and when can it fail?','Sample multiple reasoning paths and vote on the final answers. A shared misconception can make a wrong answer win more often.')
+q(25,'Beam search and voting always choose the same result given enough paths.','Beam search ranks individual sequences by score. Voting pools sequences with a common answer.',false)
+q(27,'Pure RL in R1-Zero means it used no pretrained model.','It started with pretrained V3. Zero skipped initial supervised instruction tuning.',false)
+q(27,'What two signals did R1-Zero use and what does each test?','Accuracy checks a deterministic answer or code tests. Format checks for work in the required tags and does not establish validity.')
+q(30,'The remarkable observation in Zero was that it used tags despite never being asked to include work.','The template requested tagged work. Spontaneous reconsideration within that format was the interesting behavior.',false)
+q(31,'Why add supervised training after seeing Zero’s results?','Zero mixed languages and could format answers poorly. Curated examples gave R1 a readable starting point before further RL, which also addressed language consistency.')
+q(32,'R1’s final RL used human preferences alongside verifiable rewards.','Raschka describes rules for mathematics and code and human preference feedback on other tasks.',true)
+q(33,'How does R1-Distill differ from classical distillation?','The smaller models imitated generated sequences by supervised learning. Classical distillation also makes use of teacher logits.')
+q(33,'On Qwen-32B, pure RL clearly beat learning from the larger model’s examples.','Distillation won in the reported comparison. A matched SFT plus RL control was missing.',false)
+q(34,'What separates journey learning from shortcut learning?','Shortcut learning imitates successful paths. Journey learning also shows mistakes and their corrections to teach recovery.')
+q(35,'Name Raschka’s four routes. Which can improve a deployed model without updating it?','Inference-time scaling spends more computation per request with fixed weights. Pure RL, SFT plus RL, and supervised distillation all train parameters.')
+

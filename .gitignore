@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.tmp/
+offline/
+**/review/
+*.log
+.DS_Store
+# 362 MB check fixture; regenerate with cs640/01-state-based-search/sim/build.py
+cs640/01-state-based-search/data/reference.json
+.impeccable/hook.cache.json

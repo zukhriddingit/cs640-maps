@@ -1,0 +1,56 @@
+.mfrl09 .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.mfrl09 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.mfrl09 .locator canvas{display:block;width:100%;height:auto}
+.mfrl09 .lab{flex:1;min-width:0}
+.mfrl09 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mfrl09 .row:first-child{margin-bottom:7px}
+.mfrl09 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.mfrl09 .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px var(--display)}
+.mfrl09 .row select{max-width:240px;text-overflow:ellipsis}
+.mfrl09 .map .slider{min-width:110px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px}
+.mfrl09 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.mfrl09 .slider output{color:var(--ink);font-family:var(--mono);min-width:2.5ch}
+.mfrl09 .toggle,.mfrl09 .row label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.mfrl09 .feedback{color:var(--dim);font:13px/1.35 var(--mono);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mfrl09 .treenote{color:var(--dim);font-size:13px;line-height:1.5;margin:14px 0 10px}
+.mfrl09 details.calls{margin:10px 0 4px;border-top:1px solid var(--line)}
+.mfrl09 details.calls summary{cursor:pointer;font:500 13px var(--ui);padding:9px 0;color:var(--dim)}
+.mfrl09 .checker{display:grid;gap:6px;margin:8px 0 12px;padding:12px;border:1px solid var(--line);border-radius:4px}
+.mfrl09 .checker label{font-size:13px;color:var(--dim);margin-top:4px}
+.mfrl09 .checker textarea{font:13px/1.45 var(--mono);resize:vertical}
+.mfrl09 .checker input{font:14px var(--mono)}
+.mfrl09 .checker .error{color:#B5381F;font-size:13px}
+.mfrl09 .buttons{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.mfrl09 .map .buttons button,.mfrl09 .map .checker>button{font-size:13px;padding:6px 10px}
+.mfrl09 .verdict p{margin:6px 0;font-size:14px;line-height:1.5}
+.mfrl09 .verdict .ok{border-left:3px solid var(--family);padding-left:8px}
+.mfrl09 .verdict .bad{border-left:3px solid #E2452B;padding-left:8px}
+.mfrl09 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.mfrl09 .map .gestures{font-size:13px}
+.mfrl09 .map .legend{font-size:13px;gap:10px}
+@media(max-width:1180px){.mfrl09 .map .locator{width:110px}.mfrl09 .map .dock{gap:8px;margin:0 8px 8px}.mfrl09 .row select{max-width:170px}}
+.mfrl09 .map header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mfrl09 .map .row button.flag::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid var(--dim);border-radius:2px;vertical-align:-1px}
+.mfrl09 .map .row button.flag[aria-pressed=true]::before{background:var(--family);border-color:var(--family)}
+.mfrl09 table.drive,.mfrl09 table.calc{border-collapse:collapse;font:13px/1.5 var(--mono);margin:12px 0 4px;width:100%}
+.mfrl09 table.drive th{font:500 13px var(--ui);color:var(--dim);text-align:right;padding:3px 6px;border-bottom:1px solid var(--line)}
+.mfrl09 table.drive th:first-child,.mfrl09 table.drive td:first-child{text-align:left}
+.mfrl09 table.drive td{text-align:right;padding:3px 6px}
+.mfrl09 td.err{color:#B5381F}
+.mfrl09 .update{margin:12px 0 6px;padding:10px 12px;border:1px solid var(--line);border-radius:4px}
+.mfrl09 .update .cap{font:600 12px var(--ui);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.mfrl09 table.calc th{font:500 13px var(--mono);color:var(--dim);text-align:left;padding:2px 10px 2px 0;white-space:nowrap;vertical-align:top}
+.mfrl09 table.calc td{padding:2px 0}
+.mfrl09 table.calc td.new{font-weight:700;color:var(--family)}
+.mfrl09 .gridedit{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin:8px 0}
+.mfrl09 .map .gridedit button{aspect-ratio:1;padding:0;min-width:0;font:600 12px var(--mono);border-radius:2px;background:var(--panel);color:var(--ink)}
+.mfrl09 .map .gridedit button[data-k="1"]{background:#F5D6CE;border-color:#E2452B}
+.mfrl09 .map .gridedit button[data-k="2"]{background:var(--ink)}
+.mfrl09 .map .gridedit button[data-k="3"]{background:var(--family);color:#fff}
+.mfrl09 .map .gridedit button[data-k="4"]{outline:2px solid var(--family);outline-offset:-2px}
+.mfrl09 .rewards{display:flex;gap:10px;margin:6px 0}
+.mfrl09 .rewards label{font-size:13px;color:var(--dim);display:flex;gap:5px;align-items:center}
+.mfrl09 .map .rewards input{width:58px;font:13px var(--mono);padding:4px 5px}
+.mfrl09 .checker label.inline{display:flex;gap:6px;align-items:center;color:var(--ink)}
+.mfrl09 .checker label{display:grid;gap:3px}
+.mfrl09 .checker label[hidden]{display:none}
+.mfrl09 select.paint{margin:8px 0 0}

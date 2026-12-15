@@ -1,0 +1,25 @@
+.syntax .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.syntax .map .locator{width:155px;padding:0;border:0;border-right:1px solid var(--line);flex:none}
+.locator canvas{display:block;width:100%;height:auto}
+.syntax .lab{flex:1;min-width:0}
+.syntax .row,.syntax .quick{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.syntax .row:first-child{margin-bottom:7px}
+.syntax .map .row :is(select,button),.syntax .map .quick button{font-size:13px;padding:5px 9px}
+.syntax .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.syntax .row select{max-width:50%;text-overflow:ellipsis}
+.syntax .map .slider{min-width:102px;flex:1;display:flex;gap:7px}
+.syntax .slider input{min-width:60px;flex:1;accent-color:var(--ink)}
+.syntax .slider output{color:var(--ink)}
+.syntax .feedback{color:var(--dim);font-size:13px;margin-top:5px}
+.syntax .map .pick{flex:1;min-width:140px}
+.syntax .map .quick{margin-top:12px}
+.syntax .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.syntax .map .gestures{font-size:13px}
+.syntax .map .legend{font-size:13px}
+.syntax .map .tools{left:9px}
+@media(max-width:1180px){.syntax .map .locator{width:120px}.syntax .map .dock{gap:8px;margin:0 8px 8px}.syntax .map .row select{max-width:45%}}
+.syntax .map header strong{white-space:nowrap}
+.syntax .map .legend{gap:10px}
+.syntax .legend .scale{gap:4px}
+.syntax .legend .scale i{width:48px}
+.syntax .legend .scale span{font-size:13px}
+.syntax .map .feedback{line-height:1.3}

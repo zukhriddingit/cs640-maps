@@ -1,0 +1,18 @@
+#!/bin/zsh
+# Build one Unit 4 map with Astra 6.3 via Codex. Usage: maps/run_map.sh <slug> "<exam sets for this lecture>"
+cd "$(dirname "$0")/.." || exit 1
+slug="$1"; sets="$2"
+codex exec --skip-git-repo-check -m gpt-6.3-astra -s workspace-write -c 'approval_policy="never"' -c 'model_reasoning_effort="high"' -C "$PWD" "Build the interactive 3D explorable map for CS640 lecture $slug, in maps/cs640/$slug/. Read maps/SPEC.md first, all of it: it is the brief, and its last section has a starting idea for this lecture. Then read maps/engine/README.md and the finished pilot in maps/cs640/21-large-language-models/ (its src/, NOTES.md and review/sheets/): the pilot is the accepted standard for depth, interaction and exam focus. Match it and aim higher; do not make its tower with different labels. This lecture needs an architecture and a look of its own that come from its subject.
+
+Who it is for: a student preparing for a closed-book exam with little time. The owner's three requirements, in order of weight. Target the exam: the instructor's real questions for this lecture are in content/cs640/problems/ ($sets; the other sets and sample-midterm show the style), conceptual true/false and short answers, so aim the content at exactly that and do not drown the student in technical detail. Most of what is examined comes from the assigned readings (content/cs640/readings/$slug/, read in full), not the slides. And it must be a 3D architecture built from real computed data that you can play with, like https://bbycroft.net/llm.
+
+Run the real algorithms in Python (.venv/bin/python, numpy and torch available) and, wherever practical, again live in TypeScript so the student can change the input and watch real numbers change. videos/cs640/$slug-v2/sim/ may hold reusable simulations from the film of this lecture.
+
+Two things the pilot could do better, which you should: while a step zooms into one part, keep the rest of the structure faintly present so the student never loses where they are in the whole; and make cells bright and legible enough to read at the default step view.
+
+Working alongside others. Four other maps are being built at the same time by other workers. Write only inside maps/cs640/$slug/. The engine (maps/engine/), maps/index.html, atlas.ts, vite.config.js, offline.mjs and package.json are shared and read-only for you: if the engine lacks something, add it inside your own folder and note it in NOTES.md under a heading 'Engine requests'. Your map is one Vite entry, maps/cs640/$slug/index.html, discovered automatically. The shared npm run build compiles every map, so it can fail because of a neighbour's half-written code: judge only errors in your own files and the engine, and do not fix or touch neighbours. No network; everything needed is in maps/node_modules.
+
+Verification is part of the job, as the spec says. In the pilot's sandbox headless Chromium and local servers were blocked; its NOTES.md and sim/review.mjs show how it reviewed the self-contained offline build in desktop Chrome instead. Other workers may be using the same desktop: open your own window, and do not close or navigate anyone else's. Look at every capture yourself, fix what is wrong, do two passes, and save the final captures in maps/cs640/$slug/review/. Do not claim checks you did not run.
+
+Finish with a short report: the architecture you chose and why, chapters and tour length, how each instructor question for this lecture is answered by the map, what from the readings is in and what was left out and why, what you verified and how, engine requests, and anything you are unsure is correct." > "logs/maps-$slug.log" 2>&1
+echo "exit $?"; tail -45 "logs/maps-$slug.log" | cut -c1-700

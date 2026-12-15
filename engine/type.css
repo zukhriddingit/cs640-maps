@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3efe6}
+.map,.atlas{
+  --display:Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,monospace;
+  font:500 13px/1.5 var(--ui);font-variant-numeric:tabular-nums;color:var(--ink);background:var(--sky)
+}
+:is(.map,.atlas) :is(button,select,input,textarea){font:inherit;color:inherit;min-width:0;accent-color:var(--ink);font-variant-numeric:tabular-nums}
+:is(.map,.atlas) :is(button,select){cursor:pointer;background:transparent;border:1px solid var(--line);border-radius:4px;font:500 13px/1.4 var(--ui);padding:7px 11px}
+:is(.map,.atlas) :is(button,select):hover:not(:disabled),.map button[aria-pressed=true]{border-color:var(--dim)}
+:is(.map,.atlas) :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+:is(.map,.atlas) .mode{display:flex;align-items:center;gap:7px;justify-content:center;min-width:80px}
+:is(.map,.atlas) .mode svg{width:16px;height:16px}
+:is(.map,.atlas) .num{font: .88em var(--mono)}
+@media(max-width:650px){:is(.map,.atlas) .mode{min-width:34px;padding:8px}:is(.map,.atlas) .mode span{display:none}}

@@ -1,0 +1,16 @@
+.ns23 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.ns23 .map .take b{font-size:13px}
+.ns23 .map .hot.lit{background:var(--focus);color:#1c1b19}
+.ns23 .map button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.ns23 .map .mode{display:flex}
+.ns23 .map .dock{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:7px 14px;background:var(--panel)}
+.ns23 .labbox{display:grid;gap:9px;flex:1;min-width:0}
+.ns23 .labtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ns23 .labtools .slider{flex:1;min-width:100px;max-width:280px}
+.ns23 .labtools input{accent-color:var(--family);margin:0}
+.ns23 .map .dock :is(button,select){padding:7px 10px;border-radius:4px}
+.ns23 .map .dock button.locator{padding:0;border:1px solid var(--line);overflow:hidden;background:var(--sky)}
+.ns23 .locator canvas{display:block;width:154px;height:81px}
+.ns23 .labstatus,.ns23 .labnote{font:13px/1.4 var(--ui);color:var(--dim)}
+.ns23 .map .labreset{color:var(--dim)}
+@media(max-width:1300px){.ns23 .map .dock :is(button,select){padding:6px 8px}.ns23 .locator canvas{width:138px;height:73px}}
+@media(max-width:1100px){.ns23 .locator canvas{width:102px;height:54px}.ns23 .labtools{gap:4px}.ns23 .map .dock{padding:6px;gap:5px}}

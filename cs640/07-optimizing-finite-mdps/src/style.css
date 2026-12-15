@@ -1,0 +1,61 @@
+.dp07 .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.dp07 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.dp07 .locator canvas{display:block;width:100%;height:auto}
+.dp07 .lab{flex:1;min-width:0}
+.dp07 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dp07 .row:first-child{margin-bottom:7px}
+.dp07 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.dp07 .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px var(--display)}
+.dp07 .row select{max-width:240px;text-overflow:ellipsis}
+.dp07 .map .slider{min-width:110px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px}
+.dp07 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.dp07 .slider output{color:var(--ink);font-family:var(--mono);min-width:2.5ch}
+.dp07 .toggle,.dp07 .row label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.dp07 .feedback{color:var(--dim);font:13px/1.35 var(--mono);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp07 .treenote{color:var(--dim);font-size:13px;line-height:1.5;margin:14px 0 10px}
+.dp07 details.calls{margin:10px 0 4px;border-top:1px solid var(--line)}
+.dp07 details.calls summary{cursor:pointer;font:500 13px var(--ui);padding:9px 0;color:var(--dim)}
+.dp07 ol.log{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto;font:13px/1.55 var(--mono);white-space:pre;scrollbar-width:thin}
+.dp07 ol.log li{cursor:pointer;padding:0 6px;border-left:3px solid transparent}
+.dp07 ol.log li.future{color:var(--dim);opacity:.55}
+.dp07 ol.log li.update{color:#B5381F}
+.dp07 ol.log li.now{border-left-color:var(--focus,#FFB800);background:color-mix(in srgb,#FFB800 16%,transparent)}
+.dp07 .checker{display:grid;gap:6px;margin:8px 0 12px;padding:12px;border:1px solid var(--line);border-radius:4px}
+.dp07 .checker label{font-size:13px;color:var(--dim);margin-top:4px}
+.dp07 .checker textarea{font:13px/1.45 var(--mono);resize:vertical}
+.dp07 .checker input{font:14px var(--mono)}
+.dp07 .checker .error{color:#B5381F;font-size:13px}
+.dp07 .buttons{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.dp07 .map .buttons button,.dp07 .map .checker>button{font-size:13px;padding:6px 10px}
+.dp07 .verdict p{margin:6px 0;font-size:14px;line-height:1.5}
+.dp07 .verdict .ok{border-left:3px solid var(--family);padding-left:8px}
+.dp07 .verdict .bad{border-left:3px solid #E2452B;padding-left:8px}
+.dp07 .analysis p{font-size:14px;line-height:1.5;margin:7px 0}
+.dp07 .analysis b{font:600 12px var(--ui);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.dp07 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.dp07 .map .gestures{font-size:13px}
+.dp07 .map .legend{font-size:13px;gap:10px}
+@media(max-width:1180px){.dp07 .map .locator{width:110px}.dp07 .map .dock{gap:8px;margin:0 8px 8px}.dp07 .row select{max-width:170px}}
+.dp07 .map header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp07 .map .row button.flag::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid var(--dim);border-radius:2px;vertical-align:-1px}
+.dp07 .map .row button.flag[aria-pressed=true]::before{background:var(--family);border-color:var(--family)}
+.dp07 .editor,.dp07 .log{margin:8px 0 12px}
+.dp07 .cells{display:grid;gap:3px;margin:8px 0}
+.dp07 .map .cells button.cell,.dp07 .cells span.cell{height:44px;padding:0;font:600 15px var(--mono);border-radius:2px;color:var(--ink);background:var(--panel);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.dp07 .map .cells .cell.wall{background:color-mix(in srgb,var(--ink) 14%,var(--panel));color:var(--dim)}
+.dp07 .map .cells .cell.good{border:2px solid #B5731C;color:#8A5410}
+.dp07 .map .cells .cell.bad{border:2px solid #E2452B;color:#B5381F}
+.dp07 .map .cells .cell.sel{outline:3px solid #FFB800;outline-offset:-3px}
+.dp07 .map .cells input.cellin{width:62px;height:44px;box-sizing:border-box;padding:4px;text-align:center;font:14px var(--mono)}
+.dp07 .map .cells input.cellin.ok{border:2px solid #B5731C}
+.dp07 .map .cells input.cellin.bad{border:2px solid #E2452B;background:color-mix(in srgb,#E2452B 8%,var(--panel))}
+.dp07 .inline{font-size:13px;color:var(--dim);display:flex;gap:6px;align-items:center}
+.dp07 .map .inline input{width:64px;font:13px var(--mono);padding:4px 6px}
+.dp07 table.counts{border-collapse:collapse;font:13px var(--mono);margin:6px 0;width:100%}
+.dp07 table.counts th{font:500 12px var(--ui);color:var(--dim);text-align:left;padding:4px 6px;border-bottom:1px solid var(--line)}
+.dp07 table.counts td{padding:4px 6px;border-bottom:1px solid var(--line)}
+.dp07 table.counts tr.now td{background:color-mix(in srgb,#FFB800 16%,transparent)}
+.dp07 table.counts tr[onclick],.dp07 table.counts tr{cursor:default}
+.dp07 ol.deltas{list-style:none;margin:6px 0;padding:0;max-height:220px;overflow:auto;font:13px/1.55 var(--mono);white-space:pre}
+.dp07 ol.deltas li{padding:0 6px;border-left:3px solid transparent}
+.dp07 ol.deltas li.now{border-left-color:#FFB800;background:color-mix(in srgb,#FFB800 16%,transparent)}
+.dp07 .checker select.wide{max-width:none}

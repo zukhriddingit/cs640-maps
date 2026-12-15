@@ -1,0 +1,252 @@
+{
+ "light": {
+  "zone": "prop",
+  "title": "Light bulb (slides 5–8)",
+  "source": "Slides 5–8",
+  "text": "switch_is_up.\npower_is_on.\nlight_is_on :- switch_is_up, power_is_on.\n",
+  "queries": [
+   "light_is_on"
+  ],
+  "note": ""
+ },
+ "pm510": {
+  "zone": "prop",
+  "title": "Example 5.10 / 5.11",
+  "source": "PM Ex 5.10–5.11",
+  "text": "a :- b, c.\nd.\nb :- d, e.\ne.\nb :- g, e.\nf :- a, g.\nc :- e.\n",
+  "queries": [
+   "a",
+   "f"
+  ],
+  "note": ""
+ },
+ "pm512": {
+  "zone": "prop",
+  "title": "Example 5.12 search graph",
+  "source": "PM Ex 5.12 · Fig 5.5",
+  "text": "a :- b, c.\na :- g.\na :- h.\nb :- j.\nb :- k.\nd :- m.\nd :- p.\nf :- m.\nf :- p.\ng :- m.\ng :- f.\nk :- m.\nh :- m.\np.\n",
+  "queries": [
+   "a, d"
+  ],
+  "note": ""
+ },
+ "pm513": {
+  "zone": "prop",
+  "title": "Example 5.13 loop",
+  "source": "PM Ex 5.13",
+  "text": "g :- a.\na :- b.\ng :- c.\nb :- a.\nc.\n",
+  "queries": [
+   "g"
+  ],
+  "note": ""
+ },
+ "house": {
+  "zone": "prop",
+  "title": "House wiring (Example 5.8)",
+  "source": "PM Ex 5.8 · Fig 5.2",
+  "text": "light_l1.\nlight_l2.\nok_l1.\nok_l2.\nok_cb1.\nok_cb2.\nlive_outside.\nlive_l1 :- live_w0.\nlive_w0 :- live_w1, up_s2.\nlive_w0 :- live_w2, down_s2.\nlive_w1 :- live_w3, up_s1.\nlive_w2 :- live_w3, down_s1.\nlive_l2 :- live_w4.\nlive_w4 :- live_w3, up_s3.\nlive_p1 :- live_w3.\nlive_w3 :- live_w5, ok_cb1.\nlive_p2 :- live_w6.\nlive_w6 :- live_w5, ok_cb2.\nlive_w5 :- live_outside.\nlit_l1 :- light_l1, live_l1, ok_l1.\nlit_l2 :- light_l2, live_l2, ok_l2.\ndown_s1.\nup_s2.\nup_s3.\n",
+  "queries": [
+   "lit_l2",
+   "lit_l1",
+   "light_l6"
+  ],
+  "note": ""
+ },
+ "housebug": {
+  "zone": "prop",
+  "title": "House with a buggy rule (Example 5.15)",
+  "source": "PM Ex 5.15 · Fig 5.6",
+  "text": "light_l1.\nlight_l2.\nok_l1.\nok_l2.\nok_cb1.\nok_cb2.\nlive_outside.\nlive_l1 :- live_w0.\nlive_w0 :- live_w1, up_s2.\nlive_w0 :- live_w2, down_s2.\nlive_w1 :- live_w3, up_s3.\nlive_w2 :- live_w3, down_s1.\nlive_l2 :- live_w4.\nlive_w4 :- live_w3, up_s3.\nlive_p1 :- live_w3.\nlive_w3 :- live_w5, ok_cb1.\nlive_p2 :- live_w6.\nlive_w6 :- live_w5, ok_cb2.\nlive_w5 :- live_outside.\nlit_l1 :- light_l1, live_l1, ok_l1.\nlit_l2 :- light_l2, live_l2, ok_l2.\ndown_s1.\nup_s2.\nup_s3.\n",
+  "queries": [
+   "lit_l1"
+  ],
+  "note": "The rule for live_w1 mentions up_s3 where the wiring needs up_s1."
+ },
+ "diagnosis": {
+  "zone": "prop",
+  "title": "Diagnosing the house (Fig 5.8)",
+  "source": "PM Ex 5.21–5.24 · Fig 5.8",
+  "text": "light_l1.\nlight_l2.\nlive_outside.\nlive_l1 :- live_w0.\nlive_w0 :- live_w1, up_s2, ok_s2.\nlive_w0 :- live_w2, down_s2, ok_s2.\nlive_w1 :- live_w3, up_s1, ok_s1.\nlive_w2 :- live_w3, down_s1, ok_s1.\nlive_l2 :- live_w4.\nlive_w4 :- live_w3, up_s3, ok_s3.\nlive_p1 :- live_w3.\nlive_w3 :- live_w5, ok_cb1.\nlive_p2 :- live_w6.\nlive_w6 :- live_w5, ok_cb2.\nlive_w5 :- live_outside.\nlit_l1 :- light_l1, live_l1, ok_l1.\nlit_l2 :- light_l2, live_l2, ok_l2.\nfalse :- dark_l1, lit_l1.\nfalse :- dark_l2, lit_l2.\nassumable ok_cb1, ok_cb2, ok_s1, ok_s2, ok_s3, ok_l1, ok_l2.\nup_s1.\nup_s2.\nup_s3.\ndark_l1.\ndark_l2.\n",
+  "queries": [
+   "false"
+  ],
+  "note": ""
+ },
+ "alarm": {
+  "zone": "prop",
+  "title": "Alarm, fire, tampering (Example 5.32)",
+  "source": "PM Ex 5.32",
+  "text": "alarm :- tampering.\nalarm :- fire.\nsmoke :- fire.\nassumable tampering, fire.\n",
+  "queries": [
+   "alarm",
+   "alarm, smoke"
+  ],
+  "note": ""
+ },
+ "wheeze": {
+  "zone": "prop",
+  "title": "Wheezing (Example 5.31)",
+  "source": "PM Ex 5.31",
+  "text": "bronchitis :- influenza.\nbronchitis :- smokes.\ncoughing :- bronchitis.\nwheezing :- bronchitis.\nfever :- influenza.\nfever :- infection.\nsore_throat :- influenza.\nfalse :- smokes, nonsmoker.\nassumable smokes, nonsmoker, influenza, infection.\n",
+  "queries": [
+   "wheezing",
+   "wheezing, fever",
+   "wheezing, nonsmoker"
+  ],
+  "note": ""
+ },
+ "pm529": {
+  "zone": "prop",
+  "title": "Negation as failure (Example 5.29)",
+  "source": "PM Ex 5.29–5.30",
+  "text": "p :- q, not r.\np :- s.\nq :- not s.\nr :- not t.\nt.\ns :- w.\n",
+  "queries": [
+   "p"
+  ],
+  "note": ""
+ },
+ "family": {
+  "zone": "rel",
+  "title": "Facts and rules (slides 11–17)",
+  "source": "Slides 11–17 · Clocksin & Mellish",
+  "text": "likes(john,mary).\nlikes(mary,john).\nvaluable(gold).\nfemale(jane).\nowns(john,gold).\nfather(john,mary).\ngives(john,book,mary).\nparent(X,Y) :- father(X,Y).\nparent(X,Y) :- mother(X,Y).\ngrandfather(X,Z) :- father(X,Y), parent(Y,Z).\n",
+  "queries": [
+   "likes(john,mary)",
+   "parent(john,patrick)",
+   "likes(john,X)",
+   "parent(X,mary)",
+   "gives(john,X,mary), valuable(X)"
+  ],
+  "note": ""
+ },
+ "ancestor": {
+  "zone": "rel",
+  "title": "Sample midterm Q3: ancestor",
+  "source": "Sample midterm · Question 3",
+  "text": "ancestor(X,Z) :- ancestor(X,Y), ancestor(Y,Z).\nancestor(X,Y) :- parent(X,Y).\nparent(X,Y) :- father(X,Y).\nparent(X,Y) :- mother(X,Y).\nfather(john,jack).\nfather(jack,mary).\nmother(mary,jim).\nfather(jim,john).\n",
+  "queries": [
+   "ancestor(mary,john)"
+  ],
+  "note": ""
+ },
+ "ancestor2": {
+  "zone": "rel",
+  "title": "Ancestor, base clause first",
+  "source": "Sample midterm Q3 · reordered",
+  "text": "ancestor(X,Y) :- parent(X,Y).\nancestor(X,Z) :- ancestor(X,Y), ancestor(Y,Z).\nparent(X,Y) :- father(X,Y).\nparent(X,Y) :- mother(X,Y).\nfather(john,jack).\nfather(jack,mary).\nmother(mary,jim).\nfather(jim,john).\n",
+  "queries": [
+   "ancestor(mary,john)",
+   "ancestor(mary,bob)"
+  ],
+  "note": ""
+ },
+ "ancestor3": {
+  "zone": "rel",
+  "title": "Ancestor, right recursive",
+  "source": "Sample midterm Q3 · rewritten",
+  "text": "ancestor(X,Y) :- parent(X,Y).\nancestor(X,Z) :- parent(X,Y), ancestor(Y,Z).\nparent(X,Y) :- father(X,Y).\nparent(X,Y) :- mother(X,Y).\nfather(john,jack).\nfather(jack,mary).\nmother(mary,jim).\nfather(jim,john).\n",
+  "queries": [
+   "ancestor(mary,john)",
+   "ancestor(mary,bob)"
+  ],
+  "note": ""
+ },
+ "shakira": {
+  "zone": "rel",
+  "title": "Born in Colombia (Example 15.22)",
+  "source": "PM Ex 15.22 · Fig 15.6",
+  "text": "born_in(shakira,barranquilla).\nborn_in(P,L) :- part_of(S,L), born_in(P,S).\npart_of(barranquilla,atlantico).\npart_of(atlantico,colombia).\npart_of(colombia,south_america).\n",
+  "queries": [
+   "born_in(P,colombia)"
+  ],
+  "note": ""
+ },
+ "geo": {
+  "zone": "rel",
+  "title": "South America (Fig 15.2)",
+  "source": "PM Ex 15.12 · Fig 15.2",
+  "text": "language(argentina,spanish).\nlanguage(brazil,portuguese).\nlanguage(chile,spanish).\nlanguage(paraguay,spanish).\nlanguage(peru,spanish).\nborders0(chile,peru).\nborders0(argentina,chile).\nborders0(brazil,peru).\nborders0(argentina,brazil).\nborders0(brazil,paraguay).\nborders0(argentina,paraguay).\nborders(X,Y) :- borders0(X,Y).\nborders(X,Y) :- borders0(Y,X).\n",
+  "queries": [
+   "language(C,spanish)",
+   "borders0(paraguay,X)",
+   "borders(paraguay,X)",
+   "borders(X,Y)"
+  ],
+  "note": ""
+ },
+ "penguin": {
+  "zone": "rel",
+  "title": "Birds and penguins (slides 22–23)",
+  "source": "Slides 21–23 · PM §5.7",
+  "text": "bird(tweety).\nbird(pingu).\npenguin(pingu).\ncannot_fly(X) :- penguin(X).\ncan_fly(X) :- bird(X), not cannot_fly(X).\n",
+  "queries": [
+   "can_fly(tweety)",
+   "can_fly(pingu)",
+   "can_fly(X)"
+  ],
+  "note": ""
+ },
+ "foo": {
+  "zone": "rel",
+  "title": "foo(X) :- not foo(X) (slide 21)",
+  "source": "Slide 21 · PM §5.7",
+  "text": "thing(a).\nfoo(X) :- thing(X), not foo(X).\n",
+  "queries": [
+   "foo(a)"
+  ],
+  "note": ""
+ },
+ "flounder": {
+  "zone": "rel",
+  "title": "Floundering (Example 15.45)",
+  "source": "PM Ex 15.45",
+  "text": "p(X) :- not q(X), r(X).\nq(a).\nq(b).\nr(d).\n",
+  "queries": [
+   "p(X)"
+  ],
+  "note": ""
+ },
+ "occurs": {
+  "zone": "rel",
+  "title": "The occurs check (Example 15.29)",
+  "source": "PM Ex 15.29",
+  "text": "lt(X,s(X)).\n",
+  "queries": [
+   "lt(Y,Y)"
+  ],
+  "note": ""
+ },
+ "append": {
+  "zone": "rel",
+  "title": "Lists with append (Example 15.30)",
+  "source": "PM Ex 15.30–15.31",
+  "text": "append(c(A,X),Y,c(A,Z)) :- append(X,Y,Z).\nappend(nil,Z,Z).\n",
+  "queries": [
+   "append(F,c(L,nil),c(l,c(i,c(s,c(t,nil)))))"
+  ],
+  "note": ""
+ },
+ "fair": {
+  "zone": "rel",
+  "title": "Fairness (Example 15.28)",
+  "source": "PM Ex 15.28",
+  "text": "num(0).\nnum(s(N)) :- num(N).\na :- b.\nb.\n",
+  "queries": [
+   "a",
+   "num(s(s(0)))"
+  ],
+  "note": "Infinitely many consequences: bottom-up never reaches a fixed point. An unfair order applies the num rule forever and never derives a.",
+  "infinite": true
+ },
+ "smile": {
+  "zone": "cyc",
+  "title": "Is the parent smiling? (Lenat & Marcus Fig 1)",
+  "source": "Lenat & Marcus §3 · Fig 1 · slide 27",
+  "text": "% A0, the situation: person p, daughter d, walking event e, seen by p, first of its kind\nperson(p).\ndaughter(p,d).\nsees(p,e).\naction(e,walking).\nperformer(e,d).\nfirst_walk(e,d).\n% A6 a daughter is a child\nchild(X,Y) :- daughter(X,Y).\n% A1 people love their children\nloves(X,Y) :- person(X), child(X,Y).\n% A4 a first step is a significant accomplishment\nsignificant(E,Y) :- action(E,walking), performer(E,Y), first_walk(E,Y).\n% A5 if you see an event, you know who performed it\nknows_performer(X,E,Y) :- sees(X,E), performer(E,Y).\n% A2 learning that someone you love accomplished something significant makes you happy\nhappy(X,E) :- loves(X,Y), knows_performer(X,E,Y), significant(E,Y).\n% A3 when something makes you happy, you smile\nsmiling(X,E) :- happy(X,E).\n% NQ, the negated question: p is not smiling during e\nfalse :- smiling(p,e).\n",
+  "queries": [
+   "smiling(p,e)",
+   "false"
+  ],
+  "note": "Skolem constants p, d, e stand for the witnesses in A0. The six rules are the paper’s A1–A6 in its own words; NQ is written as an integrity constraint."
+ }
+}

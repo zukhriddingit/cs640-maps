@@ -1,0 +1,32 @@
+ok  Hessian of J is X^T X / m
+ok  Slide 8: the four terms add up to L_pop(h-hat)
+ok  least squares fit has the lowest training loss in the family
+ok  slide 30 gradient matches finite differences
+ok  slide 30 gradient equals 1/m X^T (X theta - y)
+ok  fixed-rate GD reaches the least-squares fit
+ok  GD diverges just above alpha = 2 / lambda_max
+ok  golden-section line search finds the exact quadratic step g.g / g.Hg
+ok  exact line search: consecutive gradients are orthogonal (UDL problem 6.7)
+ok  slide 31: alpha = 1 on phi^2 flips the sign forever
+ok  slide 23: Gaussian NLL and least squares have the same argmin
+ok  UDL 5.3.3: ML variance is the mean squared residual
+ok  UDL 5.3.4: the heteroscedastic model has higher likelihood on this data
+ok  NLL is minus the sum of log densities
+ok  log of product = sum of logs (12 terms, no underflow)
+ok  float64: 0.5^1074 is the last nonzero power, 0.5^1075 underflows to 0
+ok  slide 17: 2^-1000000 is about 10^-301030
+ok  UDL eq 5.20: binary cross-entropy is the Bernoulli NLL
+ok  UDL eq 5.17: (1-l)^(1-y) l^y picks the right mass
+ok  UDL eq 5.24: -log softmax = logsumexp - z_y
+ok  UDL problem 6.3: Gabor gradient matches finite differences
+ok  global minimum is the lowest point on the grid
+ok  global minimum sits near the generating parameters (0, 16.6)
+ok  saddles have one negative and one positive Hessian eigenvalue
+ok  UDL Fig 6.5a: full-batch GD from this start is trapped in a local minimum
+ok  full-batch GD with a small enough rate never goes uphill here
+ok  UDL 6.2: many SGD walkers from the same start escape to the global minimum
+ok  MLP backprop gradient matches finite differences (penalised loss)
+ok  with no penalty the 16-unit net drives training loss to ~0 while validation loss climbs (overfitting)
+ok  weight decay closes most of the train/validation gap
+ok  sigmoid: first-layer gradient is over 1000x smaller than the last
+ok  relu: gradients stay within one order of magnitude across layers

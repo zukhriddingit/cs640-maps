@@ -1,0 +1,28 @@
+.reason22 .dock{padding:3px 16px 12px}
+.reason22 .coinlab{display:flex;gap:14px;align-items:stretch;background:var(--panel);padding:10px 14px;border:1px solid var(--line);border-radius:4px}
+.reason22 .coinbody{flex:1;display:grid;gap:9px;min-width:0}
+.reason22 .moves,.reason22 .outcomes,.reason22 .experiment{display:flex;align-items:center;gap:7px;font-size:13px}
+.reason22 .moves span{margin-right:4px;white-space:nowrap}
+.reason22 .moves button,.reason22 .moves select,.reason22 .experiment :is(button,select){padding:6px 10px}
+.reason22 .moves button:nth-child(-n+5){flex:1;min-width:45px}
+.reason22 .moves select{margin-left:auto}
+.reason22 .outcomes button{flex:1;display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:7px 9px}
+.reason22 .outcomes strong{font:600 14px var(--mono)}
+.reason22 .coinlab .locator{position:relative;width:148px;overflow:hidden;padding:0;background:var(--sky)}
+.reason22 .locator canvas{position:absolute;inset:0;width:100%;height:100%}
+.reason22 .map[data-mode=night] .locator :is(canvas,img){filter:invert(.85) hue-rotate(180deg)}
+.reason22 .experiment{margin:13px 0 0;flex-wrap:wrap}
+.reason22 .experiment .slider,.reason22 .experiment .notice{flex-basis:100%}
+.reason22 .experiment .notice{font:13px/1.5 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.reason22 .experiment input:not([type=range]){max-width:80%;padding:5px 8px}
+.reason22 .coinlab button[aria-pressed=true],.reason22 .experiment button[aria-pressed=true]{background:color-mix(in srgb,var(--ink) 9%,var(--panel))}
+.reason22 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)){font-size:13px}
+@media(max-width:1240px){.reason22 .coinlab{gap:6px;padding:8px}.reason22 .coinlab .locator{width:110px}.reason22 .moves button,.reason22 .moves select{padding:6px}.reason22 .outcomes button{padding:6px;font-size:13px}}
+@media(max-width:1100px){.reason22 .coinlab .locator{display:none}.reason22 .moves,.reason22 .outcomes{flex-wrap:wrap}.reason22 .outcomes strong{font-size:13px}.reason22 .moves span{display:none}}
+.reason22 .experiment input:not([type=range]){width:210px}
+.reason22 .map .hot{vertical-align:baseline}
+@media(max-height:780px){.reason22 .lesson,.reason22 .take{line-height:1.4}.reason22 .map .take{margin:12px 0 10px}.reason22 .experiment{margin-top:10px}}
+.reason22 .trace{font:13px var(--mono)}
+.reason22 .legend .swatch{font:13px var(--mono)}
+.reason22 .legend .swatch:before{height:6px;width:27px}
+.reason22 [data-mode=night] .swatch:before{background:#DB9DCA}

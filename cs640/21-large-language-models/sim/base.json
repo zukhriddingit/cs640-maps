@@ -1,0 +1,29 @@
+{
+  "train": [
+    "The fish lived in the sea",
+    "The fish lived in the sea",
+    "The fish lived in the sea",
+    "The fish lived in the sea",
+    "The fish lived in the sea",
+    "The fish lived in the blue sea",
+    "The fish lived in the blue sea",
+    "The fish lived in the blue sea",
+    "The fish lived in the river",
+    "The fish lived in the river",
+    "The fish lived in the ocean",
+    "The fish lived in the lake",
+    "The man ate the fish",
+    "The fish ate the man",
+    "Thanks for all the fish",
+    "So long and thanks for all the fish",
+    "an aardvark ate an ant",
+    "It takes great courage to let yourself appear weak",
+    "The man lived in the blue lake",
+    "The fish lived in the blue ocean",
+    "The man lived in the river",
+    "The man lived in the sea"
+  ],
+  "test": [
+    "The fish lived in the blue lake"
+  ]
+}

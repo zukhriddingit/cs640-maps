@@ -1,0 +1,51 @@
+.adv04 .map .dock{display:flex;align-items:center;gap:17px;margin:0 15px 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.adv04 .map .locator{width:150px;padding:0;border:0;border-right:1px solid var(--line);flex:none;background:none}
+.adv04 .locator canvas{display:block;width:100%;height:auto}
+.adv04 .lab{flex:1;min-width:0}
+.adv04 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.adv04 .row:first-child{margin-bottom:7px}
+.adv04 .map .row :is(select,button){font-size:13px;padding:5px 9px}
+.adv04 .sentence{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px var(--display)}
+.adv04 .row select{max-width:240px;text-overflow:ellipsis}
+.adv04 .map .slider{min-width:110px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px}
+.adv04 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.adv04 .slider output{color:var(--ink);font-family:var(--mono);min-width:2.5ch}
+.adv04 .toggle,.adv04 .row label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.adv04 .feedback{color:var(--dim);font:13px/1.35 var(--mono);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adv04 .ttt{display:grid;grid-template-columns:repeat(3,26px);gap:2px}
+.adv04 .map .ttt button{width:26px;height:26px;padding:0;font:600 15px var(--display);border-radius:2px;color:var(--ink)}
+.adv04 .map .ttt button:disabled{color:var(--ink);background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.adv04 .map .ttt button.best{outline:2px solid var(--family);outline-offset:-2px}
+.adv04 .treenote{color:var(--dim);font-size:13px;line-height:1.5;margin:14px 0 10px}
+.adv04 details.calls{margin:10px 0 4px;border-top:1px solid var(--line)}
+.adv04 details.calls summary{cursor:pointer;font:500 13px var(--ui);padding:9px 0;color:var(--dim)}
+.adv04 ol.log{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto;font:13px/1.55 var(--mono);white-space:pre;scrollbar-width:thin}
+.adv04 ol.log li{cursor:pointer;padding:0 6px;border-left:3px solid transparent}
+.adv04 ol.log li.future{color:var(--dim);opacity:.55}
+.adv04 ol.log li.update{color:#B5381F}
+.adv04 ol.log li.now{border-left-color:var(--focus,#FFB800);background:color-mix(in srgb,#FFB800 16%,transparent)}
+.adv04 .checker{display:grid;gap:6px;margin:8px 0 12px;padding:12px;border:1px solid var(--line);border-radius:4px}
+.adv04 .checker label{font-size:13px;color:var(--dim);margin-top:4px}
+.adv04 .checker textarea{font:13px/1.45 var(--mono);resize:vertical}
+.adv04 .checker input{font:14px var(--mono)}
+.adv04 .checker .error{color:#B5381F;font-size:13px}
+.adv04 .buttons{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.adv04 .map .buttons button,.adv04 .map .checker>button{font-size:13px;padding:6px 10px}
+.adv04 .verdict p{margin:6px 0;font-size:14px;line-height:1.5}
+.adv04 .verdict .ok{border-left:3px solid var(--family);padding-left:8px}
+.adv04 .verdict .bad{border-left:3px solid #E2452B;padding-left:8px}
+.adv04 .payoffs{overflow-x:auto;margin:6px 0}
+.adv04 .payoffs table{border-collapse:collapse;font:13px var(--mono)}
+.adv04 .payoffs th{font:500 13px var(--ui);color:var(--dim);padding:4px 6px;text-align:left}
+.adv04 .payoffs td{padding:3px;border:1px solid var(--line)}
+.adv04 .map .payoffs input{width:52px;padding:4px 5px;font:13px var(--mono);display:block}
+.adv04 .map .payoffs input.p1{border-left:3px solid #3F7D4E}
+.adv04 .map .payoffs input.p2{border-left:3px solid #77726A;margin-top:2px}
+.adv04 .analysis p{font-size:14px;line-height:1.5;margin:7px 0}
+.adv04 .analysis b{font:600 12px var(--ui);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.adv04 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.adv04 .map .gestures{font-size:13px}
+.adv04 .map .legend{font-size:13px;gap:10px}
+@media(max-width:1180px){.adv04 .map .locator{width:110px}.adv04 .map .dock{gap:8px;margin:0 8px 8px}.adv04 .row select{max-width:170px}}
+.adv04 .map header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adv04 .map .row button.flag::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid var(--dim);border-radius:2px;vertical-align:-1px}
+.adv04 .map .row button.flag[aria-pressed=true]::before{background:var(--family);border-color:var(--family)}

@@ -1,0 +1,25 @@
+.pg10 .map .dock{display:flex;align-items:center;gap:14px;margin:0 15px 12px;padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.pg10 .lab{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.pg10 .row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pg10 .row:empty{display:none}
+.pg10 .map .row :is(select,button){font-size:13px;padding:4px 8px}
+.pg10 .row select{max-width:230px;text-overflow:ellipsis}
+.pg10 .map .slider{min-width:170px;flex:1;display:flex;gap:7px;align-items:center;font-size:13px;color:var(--dim)}
+.pg10 .slider input{min-width:60px;flex:1;accent-color:var(--family)}
+.pg10 .slider output{color:var(--ink);font-family:ui-monospace,"SF Mono",Menlo,monospace;min-width:5ch}
+.pg10 .row button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.pg10 .feedback{color:var(--dim);font-size:13px;line-height:1.3;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.pg10 .map :is(.inspect,.pin) :is(.cite,div:not(.refrow),button:not(.icon)),.pg10 .map .gestures{font-size:13px}
+.pg10 .map .legend{font-size:13px}
+.pg10 .map header strong{white-space:nowrap}
+.pg10 .drill{display:flex;flex-direction:column;gap:12px;margin:10px 0}
+.pg10 .drill .q{border-top:1px solid var(--line);padding:10px 0 4px}
+.pg10 .drill .q p{margin:6px 0;font-size:14px;line-height:1.45}
+.pg10 .drill .field{display:inline-flex;align-items:center;gap:6px;margin:4px 10px 4px 0;font:600 13px ui-monospace,"SF Mono",Menlo,monospace}
+.pg10 .drill input{width:7ch;font:600 14px ui-monospace,"SF Mono",Menlo,monospace;padding:3px 6px;border:1px solid var(--line);border-radius:3px;background:var(--sky);color:var(--ink)}
+.pg10 .drill .verdict{min-height:18px;font:600 13px ui-monospace,"SF Mono",Menlo,monospace;margin:4px 0}
+.pg10 .drill .verdict[data-ok=true]{color:var(--family)}
+.pg10 .drill .verdict[data-ok=false]{color:#E2452B}
+.pg10 .drill details{font-size:13px;color:var(--dim)}
+.pg10 .drill summary{cursor:pointer}
+@media(max-width:1380px){.pg10 .map .dock{gap:8px;margin:0 8px 8px;padding:6px 8px}.pg10 .row select{max-width:160px}.pg10 .map .row :is(select,button){padding:3px 6px}.pg10 .map .slider{min-width:130px}.pg10 .lab{gap:4px}}
