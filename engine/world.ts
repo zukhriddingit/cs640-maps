@@ -48,6 +48,7 @@ export class World {
   private view?:View
   private flight?:{moves:[Entry,T.Vector3,T.Vector3][],from:T.Vector3,start:T.Vector3,zoom:number,goal:ReturnType<typeof fit>,time:number}
   private stale=true
+  private renderPending=true
   private pointer?:[number,number]
   private held=false
   private reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -67,6 +68,7 @@ export class World {
     this.scene.add(this.floor,keyLight,fill)
     this.renderer.autoClear=false
     const canvas=this.renderer.domElement
+    canvas.addEventListener('webglcontextrestored',()=>{this.stale=true})
     const local=(e:PointerEvent):[number,number]=>{
       const rect=canvas.getBoundingClientRect()
       return [e.clientX-rect.left,e.clientY-rect.top]
@@ -373,6 +375,8 @@ export class World {
     this.stale=true
   }
   animate(ids:string[],fraction:number){
+    // Even when the traced cell stays the same its scan uniform can move.
+    this.renderPending=true
     for(const id of this.sweep){
       const mat=this.blocks.get(id)?.mesh.material
       if(mat)mat.mapsUniforms.scan.value=-1
@@ -541,6 +545,10 @@ export class World {
     const dt=Math.min(.1,(now-this.clock)/1000);this.clock=now
     this.tick?.(dt)
     this.fly(dt)
+    this.elapsed+=dt
+    // Keep lesson clocks and pointer picking live without submitting both
+    // WebGL passes when nothing in the scene has changed.
+    if(!this.stale&&!this.pointer&&!this.renderPending)return
     this.cam.updateMatrixWorld()
     if(this.pointer&&!this.flight){
       const [x,y]=this.pointer;this.pointer=undefined
@@ -549,14 +557,16 @@ export class World {
       this.renderer.domElement.style.cursor=ref?'pointer':'grab'
     }
     if(this.stale){this.ground();this.paint();this.stale=false}
-    this.elapsed+=dt
+    this.renderPending=false
     let j=0
     const mat=new T.Matrix4(),sz=new T.Vector3(),dot=new T.Color(this.flow)
     for(const {curve,spec,line} of this.links.values()){
-      if(spec.flow===false||!line.layers.isEnabled(0)||j>=2048)continue
+      if(this.reduced||spec.flow===false||!line.layers.isEnabled(0)||j>=2048)continue
       const i=this.sweep.indexOf(spec.to.id)
-      const phase=i<0||this.fraction===0||this.fraction===1?(this.elapsed*.32+j*.127)%1:this.fraction*this.sweep.length-i
-      if(phase<0||phase>1||this.reduced)continue
+      const flowing=i<0||this.fraction===0||this.fraction===1
+      if(flowing)this.renderPending=true
+      const phase=flowing?(this.elapsed*.32+j*.127)%1:this.fraction*this.sweep.length-i
+      if(phase<0||phase>1)continue
       const t=phase*phase*(3-2*phase)
       this.dots.setMatrixAt(j,mat.compose(curve.getPoint(t),identity,sz.setScalar((3+2*(spec.strength??.4))*this.span/this.h)))
       this.dots.setColorAt(j++,this.theme?.custom?line.material.color:dot)
